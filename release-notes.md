@@ -2,7 +2,7 @@
 ---
 
 
-## [7.1.0](https://github.com/gyk92/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-12)
+## [7.1.0](https://github.com/gyk92/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-13)
 
 
 ### ⚠ BREAKING CHANGES
@@ -105,6 +105,7 @@
 * **analysis-view:** bound retained byte entropy pages ([#19047](https://github.com/gyk92/rea/issues/19047)) ([94de979](https://github.com/gyk92/rea/commit/94de979ef72202c73606cec24335aa9b4569f6a1))
 * **analysis-view:** bound retained byte entropy pages ([#19047](https://github.com/gyk92/rea/issues/19047)) ([a8d786f](https://github.com/gyk92/rea/commit/a8d786f80104a77127af542e988624be67118a81))
 * **analysis-view:** fit Android JNI row pages to the byte budget ([#15276](https://github.com/gyk92/rea/issues/15276)) ([181fd31](https://github.com/gyk92/rea/commit/181fd31f1658e0ee442b8f1549ce4af78b73f324))
+* **analysis-view:** fit API-surface pages to byte budget ([#19201](https://github.com/gyk92/rea/issues/19201)) ([4acbc17](https://github.com/gyk92/rea/commit/4acbc17e9058441e635265adefe10b968f2d8fe8))
 * **analysis-view:** fit APK signature pages to byte budget ([#18922](https://github.com/gyk92/rea/issues/18922)) ([9f0378a](https://github.com/gyk92/rea/commit/9f0378ab55271bb9072021f5c43e2ee5d31cda1f))
 * **analysis-view:** fit artifact inventory pages to byte budget ([#18187](https://github.com/gyk92/rea/issues/18187)) ([e9a01b3](https://github.com/gyk92/rea/commit/e9a01b3fa1c521057281a2f62c9f005eaaf0c01f))
 * **analysis-view:** fit binary layout pages to byte budget ([#18183](https://github.com/gyk92/rea/issues/18183)) ([a6b5a1c](https://github.com/gyk92/rea/commit/a6b5a1c2499e47f3b680c44a2978d2653bc67c2c))
@@ -117,6 +118,7 @@
 * **analysis-view:** fit managed member pages to byte budget ([#15564](https://github.com/gyk92/rea/issues/15564)) ([ba7a66b](https://github.com/gyk92/rea/commit/ba7a66b6a2121af0a0eedb1ce113cb0084ed5342))
 * **analysis-view:** fit model artifact pages to byte budget ([#18523](https://github.com/gyk92/rea/issues/18523)) ([c6407ff](https://github.com/gyk92/rea/commit/c6407ffeeb1f67210825482f1b58bcf380109857))
 * **analysis-view:** fit native function matching pages to byte budget ([#18633](https://github.com/gyk92/rea/issues/18633)) ([d8145f0](https://github.com/gyk92/rea/commit/d8145f0a323e3dd47ccfd6b8d9551422e6097563))
+* **analysis-view:** fit native function pages to byte budget ([#19200](https://github.com/gyk92/rea/issues/19200)) ([5f49b36](https://github.com/gyk92/rea/commit/5f49b365f8f37d51504155114965caaa5d9071fe))
 * **analysis-view:** fit native observation and context pages to byte budget ([#18921](https://github.com/gyk92/rea/issues/18921)) ([8bbd71b](https://github.com/gyk92/rea/commit/8bbd71bf0a02242bc4aef1e6ecacb408a284d968))
 * **analysis-view:** fit OpenAPI contract pages to byte budget ([#17803](https://github.com/gyk92/rea/issues/17803)) ([382d48d](https://github.com/gyk92/rea/commit/382d48d025c9a216faf2900f1036f4e3d3e946ef))
 * **analysis-view:** fit pcap fact pages to byte budget ([#15226](https://github.com/gyk92/rea/issues/15226)) ([2253954](https://github.com/gyk92/rea/commit/2253954eeecfefd6574d7634b03b3758d6639ba0))
@@ -489,6 +491,7 @@
 * **ci:** narrow the Android metadata checkout ([#15794](https://github.com/gyk92/rea/issues/15794)) ([38a0750](https://github.com/gyk92/rea/commit/38a075041b469ea31ad3a59dffc05bc56e38bed1))
 * **ci:** narrow the Windows native build checkout ([#15854](https://github.com/gyk92/rea/issues/15854)) ([f5a5e70](https://github.com/gyk92/rea/commit/f5a5e7024b0eab3ed0b2afe8cdc44e27afaf1547))
 * **ci:** narrow the Windows NativeAOT fixture checkout ([#15462](https://github.com/gyk92/rea/issues/15462)) ([6a06b3d](https://github.com/gyk92/rea/commit/6a06b3defa2899057fe95901d33fb23b6bdcb047))
+* **ci:** reuse the package build for Inspector verification ([#19351](https://github.com/gyk92/rea/issues/19351)) ([22f3292](https://github.com/gyk92/rea/commit/22f3292724fdc3f0011ceadfdda230f961cbdb59))
 * **ci:** scan reason markers only for matching guard expressions ([#17899](https://github.com/gyk92/rea/issues/17899)) ([0e87639](https://github.com/gyk92/rea/commit/0e876394b223ea152c17daada2b2e8fdf1bbc579))
 * **ci:** skip budget exemption scans when the marker is absent ([#17903](https://github.com/gyk92/rea/issues/17903)) ([3a5e1b4](https://github.com/gyk92/rea/commit/3a5e1b4986194e281c724d85d71859654d265dda))
 * **ci:** summarize coverage on qualification shards ([#15145](https://github.com/gyk92/rea/issues/15145)) ([4446a71](https://github.com/gyk92/rea/commit/4446a71d705d840c4d4cf2a1a864e200d02ff520))
@@ -2909,6 +2912,7 @@
 * **firmware:** share the short positional read fixture ([#16953](https://github.com/gyk92/rea/issues/16953)) ([2ddfb36](https://github.com/gyk92/rea/commit/2ddfb362ff3652eaab88f73f112bca3674933b19))
 * **firmware:** share Thumb literal classification fixtures ([#17141](https://github.com/gyk92/rea/issues/17141)) ([ee20f0f](https://github.com/gyk92/rea/commit/ee20f0f6958b451af55176337a394f17ec752212))
 * **firmware:** share two-volume UBI fixture block setup ([#17561](https://github.com/gyk92/rea/issues/17561)) ([6d3a798](https://github.com/gyk92/rea/commit/6d3a798876d95dd2ba1d453b81da79046d7b46cd))
+* **firmware:** verify exact SVD names after vector page continuation ([#19305](https://github.com/gyk92/rea/issues/19305)) ([0fa2847](https://github.com/gyk92/rea/commit/0fa284734038104e279811da0cdd678fa51fc7d2))
 * **fit:** share incomplete zero padding fixtures ([#17013](https://github.com/gyk92/rea/issues/17013)) ([50f9b9d](https://github.com/gyk92/rea/commit/50f9b9dc39ec057c02fc96f602eab808bb160a7b))
 * fix false-pass assertions, consolidate suites, and close coverage gaps ([#15519](https://github.com/gyk92/rea/issues/15519)) ([a698376](https://github.com/gyk92/rea/commit/a69837647b8757b4b7db00b44fa3285265063ba3))
 * **fixtures:** reuse shared record guard ([#17609](https://github.com/gyk92/rea/issues/17609)) ([1c55572](https://github.com/gyk92/rea/commit/1c55572d4808bb0a2892520bcdcf2b799ce1d83e))
